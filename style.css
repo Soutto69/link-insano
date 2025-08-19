@@ -1,0 +1,87 @@
+body{
+
+
+margin: 0;
+background-color: rgb(18, 18, 18);
+
+}
+header{
+  
+    background-color: black;
+color: rgb(210, 88, 88);
+display: flex;
+justify-content: space-around;
+padding: 1em;
+flex-wrap: wrap;
+}
+
+.logo{
+font-size:1.5em;
+font-weight: bold;
+color: rgb(206, 0, 41);}
+
+nav a{
+color: rgb(181, 38, 38);
+text-decoration: none;
+margin-left: 20px;
+font-size: 25px;
+}
+.banner {
+    background: url('https://wallpapers.com/images/hd/poster-reddish-jurassic-park-2fbt99qf25bd4msi.jpg') center/cover;
+    height: 500px;
+}
+.section-title{
+
+font-size: 1.em;
+padding: 20px;
+background-color: rgb(0, 0, 0);
+color: rgb(228, 0, 46);
+}
+.bebas-neue-regular{
+    font-family: "Bebas Neue", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+  }
+  .movie-grid{
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+    gap:20px;
+    padding: 0 20px 40px;
+
+
+}
+.movie-card{
+background-color: rgb(194, 0, 0);
+border-radius: 10px;
+text-align: center;
+position: relative;
+overflow: hidden;
+
+}
+.movie-card img{
+height: 400px;
+width: 100%;
+
+} 
+.movie-card h3 {
+font-size: 1.1em;
+margin:10px 5px 4px ;
+
+
+}
+.rating {
+
+position: absolute;
+top: 20px;
+left: 10px;
+background-color: aliceblue;
+padding: 5px 8px 5px;
+border-radius: 5px;
+font-size: 1.1em;
+}
+.movie-card span{
+display: block;
+font-size: 1em;
+color: rgb(0, 0, 0);
+margin-bottom: 9px;
+}
